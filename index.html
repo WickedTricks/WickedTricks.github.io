@@ -372,6 +372,13 @@ p:last-child { margin-bottom: 0; }
 .book .status { background: transparent; border-color: rgba(220,212,90,.55); color: var(--moon); }
 .book .section-head { grid-column: 1 / -1; margin-bottom: 0; }
 .book .wrap { row-gap: clamp(28px, 4vw, 44px); }
+.reviews { grid-column: 1 / -1; margin-top: clamp(16px, 3vw, 32px); background: var(--paper); border-radius: 4px; padding: clamp(20px, 3vw, 32px); }
+.reviews-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 24px; border-bottom: 1px solid var(--rule); padding-bottom: 14px; }
+.reviews-head h3 { color: var(--ink); font-size: clamp(22px, 1vw + 16px, 28px); margin: 0; }
+.reviews-all { font-family: var(--label); font-weight: 600; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--red); text-decoration: none; }
+.reviews-all:hover { text-decoration: underline; }
+.reviews-frame { display: block; width: 100%; height: 560px; border: 0; background: var(--paper); margin-top: 8px; }
+@media (max-width: 600px) { .reviews-frame { height: 640px; } }
 @media (max-width: 820px) { .games-grid { grid-template-columns: 1fr; gap: 24px; } }
 .next-link { font-family: var(--label); font-weight: 600; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: var(--red); text-decoration: none; border-bottom: 1px solid currentColor; padding-bottom: 3px; }
 .next-link:hover { color: var(--ink); }
@@ -517,6 +524,13 @@ p:last-child { margin-bottom: 0; }
           </div>
           <p class="note"><span data-after="The paperback can also be ordered">From December 2, the paperback can also be ordered</span> through Barnes &amp; Noble, Bookshop.org, and independent bookstores. Just ask for it by title.</p>
         </div>
+      </div>
+      <div class="reviews" aria-labelledby="reviews-title">
+        <div class="reviews-head">
+          <h3 id="reviews-title">What readers are saying</h3>
+          <a class="reviews-all" href="https://www.goodreads.com/book/show/261754569-kain-and-the-book-of-keepings" rel="noopener">All reviews on Goodreads →</a>
+        </div>
+        <iframe class="reviews-frame" title="Goodreads reviews of Kain and the Book of Keepings" loading="lazy" sandbox="allow-popups allow-popups-to-escape-sandbox" src="https://www.goodreads.com/api/reviews_widget_iframe?did=DEVELOPER_ID&amp;format=html&amp;isbn=9798234173270&amp;links=9B2730&amp;review_back=FAF7F0&amp;stars=B8892B&amp;text=1F2A44&amp;num_reviews=5"></iframe>
       </div>
     </div>
   </section>
