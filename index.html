@@ -14,7 +14,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Wicked Tricks Press">
 <meta property="og:title" content="Tyler Wickstrom · Author of Kain and the Book of Keepings">
-<meta property="og:description" content="Myth, religion, and epic adventure. Kain and the Book of Keepings arrives December 2, 2026 in paperback and ebook. Ebook pre-orders are open now.">
+<meta property="og:description" content="Myth, religion, and epic adventure. Kain and the Book of Keepings is out now in paperback and ebook.">
 <meta property="og:url" content="https://wickedtrickspress.com/">
 <meta property="og:image" content="https://wickedtrickspress.com/img/social-preview.jpg">
 <meta property="og:image:width" content="1200">
@@ -487,7 +487,7 @@ p:last-child { margin-bottom: 0; }
       </div>
 
       <div>
-        <p class="status" data-after="New release · Paperback &amp; ebook">Coming December 2 · Paperback &amp; ebook</p>
+        <p class="status">New release · Paperback &amp; ebook</p>
         <h2 id="book-title">Kain and the Book of Keepings</h2>
         <p class="byline">Cover art by <a href="https://www.instagram.com/folklaurel/" rel="noopener">Colin Laurel</a> · Editing by <a href="https://www.amoureditorialhouse.com/" rel="noopener">Joanna St Amour</a></p>
 
@@ -505,14 +505,14 @@ p:last-child { margin-bottom: 0; }
         </div>
 
         <div class="buy">
-          <h3 data-after="Get the book">Pre-order now · Out December 2</h3>
+          <h3>Get the book</h3>
           <ul class="formats">
-            <li><b>Ebook</b> <span data-after="Available now on Kindle">Pre-order now on Kindle · delivered December 2</span></li>
-            <li><b>Paperback</b> <span data-after="Available now">Available December 2</span></li>
+            <li><b>Ebook</b> <span>Available now on Kindle</span></li>
+            <li><b>Paperback</b> <span>Available now</span></li>
           </ul>
           <div class="btn-row">
-            <a class="btn btn-solid" href="https://a.co/d/0b5IqKGZ" rel="noopener" data-after="Kindle ebook">Pre-order the ebook</a>
-            <a class="btn btn-line" href="https://www.amazon.com/dp/B0HPSN93GK" rel="noopener" data-after="Paperback on Amazon">Paperback on Amazon</a>
+            <a class="btn btn-solid" href="https://a.co/d/0b5IqKGZ" rel="noopener">Kindle ebook</a>
+            <a class="btn btn-line" href="https://www.amazon.com/dp/B0HPSN93GK" rel="noopener">Paperback on Amazon</a>
           </div>
           <a class="gr-badge" href="https://www.goodreads.com/book/show/261754569-kain-and-the-book-of-keepings" rel="noopener"><img src="img/goodreads-badge-add.png" width="130" height="41" alt="Add Kain and the Book of Keepings to your Goodreads shelf"></a>
           <div class="instore">
@@ -522,7 +522,7 @@ p:last-child { margin-bottom: 0; }
               <li><a href="https://whiteoakbooks.net/" rel="noopener">White Oak Books</a> <span>1700 Main St, Suite D, Vancouver</span></li>
             </ul>
           </div>
-          <p class="note"><span data-after="The paperback can also be ordered">From December 2, the paperback can also be ordered</span> through Barnes &amp; Noble, Bookshop.org, and independent bookstores. Just ask for it by title.</p>
+          <p class="note"><span>The paperback can also be ordered</span> through Barnes &amp; Noble, Bookshop.org, and independent bookstores. Just ask for it by title.</p>
         </div>
       </div>
       <div class="reviews" aria-labelledby="reviews-title">
@@ -744,7 +744,7 @@ p:last-child { margin-bottom: 0; }
     }
     document.getElementById('year').textContent = new Date().getFullYear();
 
-    // On release day, swap pre-order wording for "available now" wording.
+    // (Release-day wording swap no longer needed; launch wording is now permanent.)
     if (now >= Date.parse('2026-12-02T00:00:00-08:00')) {
       document.querySelectorAll('[data-after]').forEach(function (el) { el.textContent = el.dataset.after; });
     }
