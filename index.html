@@ -372,6 +372,22 @@ p:last-child { margin-bottom: 0; }
 .book .status { background: transparent; border-color: rgba(220,212,90,.55); color: var(--moon); }
 .book .section-head { grid-column: 1 / -1; margin-bottom: 0; }
 .book .wrap { row-gap: clamp(28px, 4vw, 44px); }
+.hunt { grid-column: 1 / -1; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: clamp(28px, 5vw, 64px); align-items: center; margin-top: clamp(16px, 3vw, 32px); padding-top: clamp(28px, 4vw, 44px); border-top: 1px solid rgba(255,255,255,.16); }
+.hunt-art { position: relative; width: 220px; height: 340px; }
+.hunt-mark { position: absolute; top: 0; display: block; width: 94px; border-radius: 8px; box-shadow: 0 18px 40px rgba(0,0,0,.45); transition: transform .25s ease; }
+.hunt-mark img { display: block; width: 100%; height: auto; border-radius: 8px; }
+.hunt-front { left: 10px; top: 14px; transform: rotate(-6deg); }
+.hunt-back { left: 112px; transform: rotate(4deg); z-index: 1; }
+.hunt-mark:hover { transform: rotate(0deg) translateY(-6px); z-index: 2; }
+.hunt-copy h3 { font-size: clamp(22px, 1vw + 16px, 28px); color: #fff; margin: 0 0 12px; }
+.hunt-copy p:not(.status) { color: #D6DEEA; max-width: 46ch; font-size: 17px; }
+.clues { list-style: none; margin: 14px 0 20px; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 8px 22px; max-width: 560px; }
+.clues li { font-style: italic; color: #D6DEEA; font-size: 16px; line-height: 1.3; padding-left: 22px; position: relative; }
+.clues li::before { content: ""; position: absolute; left: 0; top: 6px; width: 10px; height: 10px; border: 1.5px solid var(--moon); }
+.btn-gold { background: var(--moon); color: var(--night); border-color: var(--moon); }
+.btn-gold:hover { background: #fff; border-color: #fff; color: var(--night); }
+.hunt-note { margin-top: 16px; font-size: 16px; color: #B9C5D6 !important; }
+@media (max-width: 820px) { .hunt { grid-template-columns: 1fr; } .hunt-art { margin: 0 auto; } .clues { grid-template-columns: 1fr; } }
 .reviews { grid-column: 1 / -1; width: 100%; max-width: 860px; justify-self: center; margin-top: clamp(16px, 3vw, 32px); background: var(--paper); border-radius: 4px; padding: clamp(18px, 2.5vw, 26px); }
 .reviews-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 24px; border-bottom: 1px solid var(--rule); padding-bottom: 14px; }
 .reviews-head h3 { color: var(--ink); font-size: clamp(22px, 1vw + 16px, 28px); margin: 0; }
@@ -523,6 +539,29 @@ p:last-child { margin-bottom: 0; }
             </ul>
           </div>
           <p class="note"><span>The paperback can also be ordered</span> through Barnes &amp; Noble, Bookshop.org, and independent bookstores. Just ask for it by title.</p>
+        </div>
+      </div>
+      <div class="hunt" aria-labelledby="hunt-title">
+        <div class="hunt-art">
+          <a class="hunt-mark hunt-front" href="img/bookmark-front.png" target="_blank" rel="noopener"><img src="img/bookmark-front-384.png" width="384" height="1344" alt="Front of the Kain bookmark: Wicked Tricks Press, Tyler Wickstrom, the book and the newsletter" loading="lazy"></a>
+          <a class="hunt-mark hunt-back" href="img/bookmark-back.png" target="_blank" rel="noopener"><img src="img/bookmark-back-384.png" width="384" height="1344" alt="Back of the Kain bookmark: the Find the Poem scavenger hunt with six clues" loading="lazy"></a>
+        </div>
+        <div class="hunt-copy">
+          <p class="status">Bookmark scavenger hunt</p>
+          <h3 id="hunt-title">Find the Poem</h3>
+          <p>Every chapter of <cite>Kain and the Book of Keepings</cite> opens with a poem. The back of the bookmark has six clues. Match each one to its chapter, and the Book of Keepings unseals a secret game.</p>
+          <ul class="clues">
+            <li>“Unhelpful digging supervisors.”</li>
+            <li>“Would make a good shoe mat.”</li>
+            <li>“Is ‘foeman’ even a word???”</li>
+            <li>“Structurally unsound planter design.”</li>
+            <li>“Everyone has a tell.”</li>
+            <li>“Watch your fingers!”</li>
+          </ul>
+          <div class="btn-row">
+            <a class="btn btn-line" href="https://kain-keepings.netlify.app/" rel="noopener">Solved them? Unseal the game</a>
+          </div>
+          <p class="hunt-note">No bookmark? The clues are all here. Pick one up at an event.</p>
         </div>
       </div>
       <div class="reviews" aria-labelledby="reviews-title">
