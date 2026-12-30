@@ -222,7 +222,11 @@ p:last-child { margin-bottom: 0; }
 }
 .book .eyebrow { color: var(--moon); }
 .book .wrap { position: relative; z-index: 1; display: grid; grid-template-columns: minmax(0, 380px) minmax(0, 1fr); gap: clamp(36px, 6vw, 88px); align-items: start; }
-.cover { position: sticky; top: 96px; }
+.cover { grid-column: 1; grid-row: 2; }
+.book-info { grid-column: 2; grid-row: 2 / span 2; }
+.book-side { grid-column: 1; grid-row: 3; }
+.book-side .note { margin-top: 18px; font-size: 17px; color: #B9C5D6; }
+.book-side .instore { margin-top: 0; padding-top: 24px; border-top: 1px solid rgba(255,255,255,.16); }
 /* Flipping book: front and back faces share one box */
 .flip { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: pointer; perspective: 1600px; -webkit-tap-highlight-color: transparent; }
 .flip:focus-visible { outline: 2px solid var(--moon); outline-offset: 6px; }
@@ -272,7 +276,7 @@ p:last-child { margin-bottom: 0; }
 .more summary::after { content: "+"; font-size: 18px; line-height: 1; }
 .more[open] summary::after { content: "–"; }
 .more[open] summary { margin-bottom: 14px; }
-.recap { margin-top: 32px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,.16); }
+.recap { grid-column: 1 / -1; width: 100%; max-width: 860px; justify-self: center; }
 .recap h3 { font-family: var(--label); font-weight: 600; font-size: 13px; letter-spacing: .2em; text-transform: uppercase; color: #B9C5D6; margin: 0 0 6px; }
 .recap > p { color: #D6DEEA; font-size: 17px; margin: 0; }
 /* Stay hidden until the PriorPages widget has drawn itself */
@@ -296,7 +300,8 @@ p:last-child { margin-bottom: 0; }
 .instore li span { color: #B9C5D6; font-size: 16px; }
 @media (max-width: 820px) {
   .book .wrap { grid-template-columns: 1fr; }
-  .cover { position: static; max-width: 300px; }
+  .cover { max-width: 300px; }
+  .cover, .book-info, .book-side { grid-column: 1; grid-row: auto; }
 }
 
 /* Sections on paper */
@@ -505,14 +510,9 @@ p:last-child { margin-bottom: 0; }
           <p class="flip-hint" aria-hidden="true"><span class="to-back">↻ Tap the book to see the back</span><span class="to-front">↺ Tap to see the front</span></p>
           <button class="zoom-btn" type="button" id="zoom-open" aria-haspopup="dialog">Zoom in</button>
         </div>
-        <div class="recap" aria-labelledby="recap-title">
-          <h3 id="recap-title">Picking it back up?</h3>
-          <p>Catch up chapter by chapter, without spoilers.</p>
-          <script src="https://priorpages.com/widget.js" data-widget="dc9b010ba266"></script>
-        </div>
       </div>
 
-      <div>
+      <div class="book-info">
         <p class="status">New release · Paperback &amp; ebook</p>
         <h2 id="book-title">Kain and the Book of Keepings</h2>
         <p class="byline">Cover art by <a href="https://www.instagram.com/folklaurel/" rel="noopener">Colin Laurel</a> · Editing by <a href="https://www.amoureditorialhouse.com/" rel="noopener">Joanna St Amour</a></p>
@@ -542,7 +542,10 @@ p:last-child { margin-bottom: 0; }
             <a class="btn btn-line" href="https://www.amazon.com/dp/B0HPSN93GK" rel="noopener">Paperback on Amazon</a>
           </div>
           <a class="gr-badge" href="https://www.goodreads.com/book/show/261754569-kain-and-the-book-of-keepings" rel="noopener"><img src="img/goodreads-badge-add.png" width="130" height="41" alt="Add Kain and the Book of Keepings to your Goodreads shelf"></a>
-          <div class="instore">
+        </div>
+      </div>
+      <div class="book-side">
+        <div class="instore">
             <h4>Find it in person <span class="instore-when">On shelves now</span></h4>
             <ul>
               <li><a href="https://vintage-books.net/" rel="noopener">Vintage Books</a> <span>6613 E Mill Plain Blvd, Vancouver</span></li>
@@ -550,7 +553,6 @@ p:last-child { margin-bottom: 0; }
             </ul>
           </div>
           <p class="note"><span>The paperback can also be ordered</span> through Barnes &amp; Noble, Bookshop.org, and independent bookstores. Just ask for it by title.</p>
-        </div>
       </div>
       <div class="hunt" aria-labelledby="hunt-title">
         <div class="hunt-art">
@@ -581,6 +583,11 @@ p:last-child { margin-bottom: 0; }
           <a class="reviews-all" href="https://www.goodreads.com/book/show/261754569-kain-and-the-book-of-keepings" rel="noopener">All reviews on Goodreads →</a>
         </div>
         <iframe class="reviews-frame" title="Goodreads reviews of Kain and the Book of Keepings" loading="lazy" sandbox="allow-popups allow-popups-to-escape-sandbox" src="https://www.goodreads.com/api/reviews_widget_iframe?did=DEVELOPER_ID&amp;format=html&amp;isbn=9798234173270&amp;links=9B2730&amp;review_back=FAF7F0&amp;stars=B8892B&amp;text=1F2A44&amp;num_reviews=5"></iframe>
+      </div>
+      <div class="recap" aria-labelledby="recap-title">
+        <h3 id="recap-title">Picking it back up?</h3>
+        <p>Catch up on the story so far. Pick the chapter you’re on. <em>Spoilers up to that point.</em></p>
+        <script src="https://priorpages.com/widget.js" data-widget="dc9b010ba266"></script>
       </div>
     </div>
   </section>
