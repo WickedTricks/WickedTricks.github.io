@@ -272,6 +272,11 @@ p:last-child { margin-bottom: 0; }
 .more summary::after { content: "+"; font-size: 18px; line-height: 1; }
 .more[open] summary::after { content: "–"; }
 .more[open] summary { margin-bottom: 14px; }
+.recap { margin-top: 28px; }
+.recap h3 { font-family: var(--label); font-weight: 600; font-size: 13px; letter-spacing: .2em; text-transform: uppercase; color: #B9C5D6; margin: 0 0 6px; }
+.recap > p { color: #D6DEEA; font-size: 17px; margin: 0; }
+/* Stay hidden until the PriorPages widget has drawn itself */
+.recap:not(:has(> div)) { display: none; }
 .buy { margin-top: 36px; padding-top: 30px; border-top: 1px solid rgba(255,255,255,.16); }
 .buy h3 { font-family: var(--label); font-weight: 600; font-size: 13px; letter-spacing: .2em; text-transform: uppercase; color: #B9C5D6; margin-bottom: 16px; }
 .formats { list-style: none; margin: 0 0 22px; padding: 0; display: grid; gap: 8px; color: #D3DAE5; }
@@ -518,6 +523,12 @@ p:last-child { margin-bottom: 0; }
             <p class="tagline">Death will finish what he started.</p>
             <p class="pitch"><cite>Kain and the Book of Keepings</cite> reimagines Genesis and Revelation as bookends to the same story—where gods, mankind, and myth were born, and will ultimately conclude. And just possibly… begin again.</p>
           </details>
+        </div>
+
+        <div class="recap" aria-labelledby="recap-title">
+          <h3 id="recap-title">Picking it back up?</h3>
+          <p>Catch up chapter by chapter, without spoilers.</p>
+          <script src="https://priorpages.com/widget.js" data-widget="dc9b010ba266"></script>
         </div>
 
         <div class="buy">
