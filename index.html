@@ -276,7 +276,8 @@ p:last-child { margin-bottom: 0; }
 .more summary::after { content: "+"; font-size: 18px; line-height: 1; }
 .more[open] summary::after { content: "–"; }
 .more[open] summary { margin-bottom: 14px; }
-.recap { grid-column: 1 / -1; width: 100%; max-width: 680px; justify-self: center; text-align: center; box-sizing: border-box; padding: clamp(24px, 3vw, 34px) clamp(20px, 3vw, 36px) clamp(18px, 2.5vw, 26px); background: linear-gradient(180deg, rgba(220,212,90,.07), rgba(255,255,255,.02)); border: 1px solid rgba(220,212,90,.32); border-top: 3px solid var(--moon); border-radius: 6px; box-shadow: 0 18px 40px rgba(0,0,0,.25); }
+.recap { grid-column: 1 / -1; width: 100%; text-align: center; margin-top: clamp(16px, 3vw, 32px); padding-top: clamp(28px, 4vw, 44px); border-top: 1px solid rgba(255,255,255,.16); }
+.recap > * { max-width: 640px; margin-left: auto !important; margin-right: auto !important; }
 .recap .status { background: transparent; border-color: rgba(220,212,90,.55); color: var(--moon); }
 .recap h3 { font-family: var(--title); font-size: clamp(22px, 1vw + 16px, 28px); color: #fff; margin: 0 0 12px; }
 .recap > p:not(.status) { color: #D6DEEA; font-size: 17px; margin: 0 0 6px; }
